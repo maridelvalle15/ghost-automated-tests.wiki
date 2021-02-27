@@ -4,10 +4,14 @@ Las herramientas utilizadas para la implementación de las pruebas automatizadas
 
 ## Cypress
 ### Pros
+* 
 
 ### Contras
+* 
 
 ## Kraken
 ### Pros
+* 
 
 ### Contras
+* 
