@@ -11,7 +11,7 @@ Las herramientas utilizadas para la implementación de las pruebas automatizadas
 
 ## Kraken
 ### Pros
-* 
+* Facilita la implementación de pruebas e2e para aplicaciones web
 
 ### Contras
-* 
+* Si un escenario falla es difícil saber por qué ya que no se muestra suficiente detalle
