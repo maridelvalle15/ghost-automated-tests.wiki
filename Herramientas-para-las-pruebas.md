@@ -4,10 +4,17 @@ Las herramientas utilizadas para la implementación de las pruebas automatizadas
 
 ## Cypress
 ### Pros
-* 
+* Permite ejecutar pruebas de forma automatizada, lo cual puede ahorrar tiempos y costos
+* Amplia documentación y material para comprender el uso de esta herramienta
+* Facilidad en el uso, especialmente en el hecho de que no existe un desgaste en instalación, es simplemente descargar un paquete de internet y abrir el ejecutable
+* El uso de la herramienta es gratuito, esto puede ser un plus para que las empresas decidan utilizarlo
+* Una vez ejecutada la prueba se puede hacer seguimiento paso a paso (debug) para identificar en qué instrucción falla la prueba e intuir mejor el error, además la herramienta proporciona indicaciones a cerca del error.
 
 ### Contras
-* 
+* Las pruebas se escriben en un lenguaje técnico, por lo que puede ser difícil comprenderlas por parte del personal no técnico
+* A pesar de la amplia documentación, se requiere de experticia para poder interpretar los fallos y corregir las pruebas
+* Para una persona junior la curva de aprendizaje puede ser demorada, es mejor que se acompañe de un experto mientras adquiere la habilidad en el uso de la herramienta y construcción de las pruebas
+* Ante cambios muy drásticos en la aplicación (GUI) las pruebas pueden fallar y se puede llegar a requerir una reescritura o reelaboración
 
 ## Kraken
 ### Pros
