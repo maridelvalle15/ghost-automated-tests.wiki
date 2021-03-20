@@ -6,9 +6,9 @@
 
 **Ambiente de pruebas:** 
 
-Ingeniero 1: Google Chrome, Version 88.0.4324.96, App de escritorio. Sistema Operativo Windows 10 - Orientación Landscape
+Ingeniero 1 (Pilar Guataquira): Google Chrome, Version 88.0.4324.96, App de escritorio. Sistema Operativo Windows 10 - Orientación Landscape
 
-Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - Orientación Landscape 
+Ingeniero 2 (Marisela Del Valle): Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - Orientación Landscape 
 
 ## LISTADO DE FUNCIONALIDADES
 
@@ -66,12 +66,12 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 |PR018   | 31/01/2021  | Marisela Del Valle  | F07   | Funcional  | Positivo  | Al eliminar una opción de navegación ésta debe de desaparecer en la previsualización del sitio  | [Video PR018](https://drive.google.com/file/d/1F2JNxuAyO4za7bRld1bbh_bRnE9-6Kix/view?usp=sharing)  | No Aplica  |
 |PR019   | 31/01/2021  | Marisela Del Valle  | F08   | Funcional  | Positivo  | Se debe poder modificar de manera exitosa las opciones de navegación del sitio  | [Video PR019](https://drive.google.com/file/d/1SMurrUvo4aj24U_Rlq10NqsfaGb04AN9/view?usp=sharing)  | No Aplica  |
 |PR020   | 31/01/2021  | Marisela Del Valle  | F08   | Funcional  | Positivo  |  Al editar las opciones de navegación se deben ver los cambios en la previsualización del sitio | [Video PR020](https://drive.google.com/file/d/1EBsAC5UM46Txa3SibCoO9jKUm6DHhiGH/view?usp=sharing)  | No Aplica  |
-|PR021   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR022   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR023   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR024   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR025   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR026   | 31/01/2021  |   |   |   |   |   |   |   |
+|PR021   | 31/01/2021  | Pilar Guataquira - Marisela Del Valle  | F09  | Funcional  | Negativo  | Enviar invitación a nuevo colaborador  | [Video PR021 - Pilar](https://drive.google.com/file/d/1yZ1aIsvDSuLPCVq5tdQoAtN1WVyjkwKG/view?usp=sharing) [Video PR021 - Marisela](https://drive.google.com/file/d/1qcxyNIrhUy4pMxAEUb5A96bnL51f7mf2/view?usp=sharing) | Exploratorias-F09-Issue1 |
+|PR022   | 30/01/2021  | Marisela Del Valle  | F09  | Funcional  | Positivo  | Continuar sin necesidad de invitar usuarios como colaboradores  | [Video PR022](https://drive.google.com/file/d/1F_uRnnrU6TDuW7Np5OZFoAgxR0TUEsJJ/view?usp=sharing)  | No Aplica  |
+|PR023   | 31/01/2021  | Pilar Guataquira  |  F09 | Funcional  | Positivo  | Enviar invitación a e-mail (usuario) ya existente  | [Video PR023](https://drive.google.com/file/d/1zokBNTH2rq9kuXqlc0ywkhUY7M_lsQvz/view?usp=sharing)  | No Aplica  |
+|PR024   | 31/01/2021  | Pilar Guataquira  | F10  | Funcional  |  Positivo  | Revocar invitación enviada  | [Video PR024](https://drive.google.com/file/d/1Upv1myjQ7IgQRHUHcijWNgKH8azU8y34/view?usp=sharing)  | No Aplica  |
+|PR025   | 31/01/2021  | Pilar Guataquira  | F10  | Funcional  | Positivo  | Cambiar rol a usuario colaborador  |  [Video PR025 - Pilar](https://drive.google.com/file/d/1kx2JYf2Vk1-RqAXj67gCQOj87IeC2Clt/view?usp=sharing) [Video PR025 - Marisela](https://drive.google.com/file/d/1lJOVMqrnnINeICSQvmE9xe9KaSke_m6d/view?usp=sharing)| No Aplica   |
+|PR026   | 31/01/2021  | Marisela Del Valle  | F10  | Funcional  |  Positivo | Se debe poder editar los datos de los usuarios colaboradores de manera exitosa  | [Video PR026](https://drive.google.com/file/d/1wkiznk3lII8OsXjSqX1soHwPvRdC72rf/view?usp=sharing)  | No Aplica   |
 |PR027   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR028   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR029   | 31/01/2021  |   |   |   |   |   |   |   |
