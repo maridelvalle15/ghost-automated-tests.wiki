@@ -1,7 +1,14 @@
-# pruebas exploratorias
+# PRUEBAS EXPLORATORIAS
+
 **Aplicación bajo pruebas:** Ghost
-**Versión:** 3.41.6 (Verificar versión con Marisela)
-**Ambiente de pruebas:** App de escritorio. Sistema Operativo Windows 10 (Incluir el de Marisela) INCLUIR RESOLUCIÓN DE PANTALLA 
+
+**Versión:** 3.41.6
+
+**Ambiente de pruebas:** 
+
+Ingeniero 1: Google Chrome, Version 88.0.4324.96, App de escritorio. Sistema Operativo Windows 10 - Orientación Landscape
+
+Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - Orientación Landscape 
 
 ## LISTADO DE FUNCIONALIDADES
 
@@ -34,3 +41,56 @@
 | F25 |   |
 
 ## ESCENARIOS DE PRUEBAS EJECUTADOS
+
+|  Id. prueba | Fecha (dd/mm/aaaa)  | Autor/Tester  | Funcionalidad  |  Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix)  | Nombre del escenario  | Enlace a video de la prueba  |  Errores encontrados (Id de las incidencias) |
+|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
