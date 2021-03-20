@@ -47,13 +47,13 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 |PR001   | 31/01/2021  |  * Pilar Guataquira | F01  | Funcional  | Positivo  | Crear Post título corto  | [Video PR001](https://drive.google.com/file/d/12219hTEr2Fl5AZEBNNuAriQ0mdSNO7Pi/view?usp=sharing)  | No Aplica  |
 |PR002   | 31/01/2021  | Pilar Guataquira  | F01  | Funcional  | Negativo  | Crear Post título largo  | [Video PR002](https://drive.google.com/file/d/1cnlOk3684-4nk1Kr2hW8B1FWHERorr4i/view?usp=sharing)  |  Falta reportar |
 |PR003   | 31/01/2021  | Marisela Del Valle  | F01  | Funcional  | Positivo  | Se debe poder crear un post de manera exitosa  | [Video PR003](https://drive.google.com/file/d/1X0xkGsBPtU2oDKGQgj_87GIfcrE5CHn4/view?usp=sharing)  | No Aplica  |
-|PR004   | 31/01/2021  | Marisela Del Valle  | F01  | Funcional  | Positivo  | Al crear un post éste debe ser visible en la previsualización del sitio  |   | No Aplica  |
-|PR005   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR006   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR007   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR008   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR009   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR010   | 31/01/2021  |   |   |   |   |   |   |   |
+|PR004   | 31/01/2021  | Marisela Del Valle  | F01  | Funcional  | Positivo  | Al crear un post éste debe ser visible en la previsualización del sitio  |  [Video PR004](https://drive.google.com/file/d/1UUWla9fVhyNs-aTRwqN5OjqXKswaK5kf/view?usp=sharing) | No Aplica  |
+|PR005   | 31/01/2021  |  Pilar Guataquira | F02  | Funcional  | Positivo  | Editar Post publicado por el autor logueado  |  [Video PR005](https://drive.google.com/file/d/1F81O-IsNJ-GvuzjBI6JDCIyHE7kT7QOk/view?usp=sharing) | No Aplica  |
+|PR006   | 31/01/2021  | Pilar Guataquira  | F02  | Funcional  | Positivo  | Editar Post Publicado Otro Autor  | [Video PR006](https://drive.google.com/file/d/19oGHr0GJjjvhD99HVdrya81QHv9O_HTH/view?usp=sharing)  | No Aplica  |
+|PR007   | 31/01/2021  | Marisela Del Valle  | F02  | Funcional  | Positivo  | Se debe poder editar un post de manera exitosa  | [Video PR007](https://drive.google.com/file/d/1eb4GQsqnULLA6ToQKIlKAfnSLl0UiZrL/view?usp=sharing)  |  No Aplica |
+|PR008   | 31/01/2021  | Marisela Del Valle  | F02  | Funcional  | Positivo  |  Al editar un post los cambios deben verse reflejados en la previsualización del sitio | [Video PR008](https://drive.google.com/file/d/14UYHPUMnrsQO-E6xdogbLSDZEP7ydoRr/view?usp=sharing)  | No Aplica  |
+|PR009   | 31/01/2021  | Pilar Guataquira  | F03  | Funcional  | Positivo   |  Eliminar Post Publicado |  [Video PR009](https://drive.google.com/file/d/1NvFZZdERShFZXBy-Yz39-o4EZPvdR5yi/view?usp=sharing) | No Aplica  |
+|PR010   | 31/01/2021  | Pilar Guataquira  | F03  | Funcional  | Positivo   | Eliminar Post No Publicado  | [Video PR010](https://drive.google.com/file/d/1NND0eR6vFyMyOm5mgSrMsFPA7G73fE0n/view?usp=sharing)  | No Aplica  |
 |PR011   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR012   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR013   | 31/01/2021  |   |   |   |   |   |   |   |
