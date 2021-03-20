@@ -54,12 +54,12 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 |PR008   | 31/01/2021  | Marisela Del Valle  | F02  | Funcional  | Positivo  |  Al editar un post los cambios deben verse reflejados en la previsualización del sitio | [Video PR008](https://drive.google.com/file/d/14UYHPUMnrsQO-E6xdogbLSDZEP7ydoRr/view?usp=sharing)  | No Aplica  |
 |PR009   | 31/01/2021  | Pilar Guataquira  | F03  | Funcional  | Positivo   |  Eliminar Post Publicado |  [Video PR009](https://drive.google.com/file/d/1NvFZZdERShFZXBy-Yz39-o4EZPvdR5yi/view?usp=sharing) | No Aplica  |
 |PR010   | 31/01/2021  | Pilar Guataquira  | F03  | Funcional  | Positivo   | Eliminar Post No Publicado  | [Video PR010](https://drive.google.com/file/d/1NND0eR6vFyMyOm5mgSrMsFPA7G73fE0n/view?usp=sharing)  | No Aplica  |
-|PR011   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR012   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR013   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR014   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR015   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR016   | 31/01/2021  |   |   |   |   |   |   |   |
+|PR011   | 31/01/2021  | Pilar Guataquira  | F04  | Funcional  | Positivo  | Crear Nueva Página  | [Video PR011](https://drive.google.com/file/d/1dE6alrAUWmH7KCsgolSL4XOhGcWdugdw/view?usp=sharing)  | No Aplica  |
+|PR012   | 31/01/2021  | Pilar Guataquira  | F04  | Funcional  | Mix  | Crear Nueva Página con mismo título  | [Video PR012](https://drive.google.com/file/d/1HaLUjrx3r_2csqOcFbU1N2AFbQEVIDJF/view?usp=sharing)  | Falta  |
+|PR013   | 31/01/2021  | Pilar Guataquira   | F05  | Funcional  | Positivo  | Eliminar Página Publicada  |  [Video PR013](https://drive.google.com/file/d/1dbuLs4kdmBXgLdzYFplzzCa8kaqhrZMG/view?usp=sharing) | No Aplica  |
+|PR014   | 31/01/2021  | Pilar Guataquira   | F05  | Funcional  | Positivo  | Eliminar Página No Publicada  | [Video PR014](https://drive.google.com/file/d/1eQOUCyspiQgEOtnjOsgAk4tSty5Gmj8S/view?usp=sharing)  | No Aplica  |
+|PR015   | 31/01/2021  | Pilar Guataquira  | F06  |  Funcional | Positivo  |  Diseño de nueva pestaña en el Blog |  [Video PR015 - Pilar](https://drive.google.com/file/d/1YGuua5RWo9UfBoHTnkl_BS4ZLfgRFzek/view?usp=sharing) [Video PR015 - Marisela](https://drive.google.com/file/d/1pf1j8moWQVtq68FJCE9lHPhS_hnDq96u/view) | No Aplica  |
+|PR016   | 31/01/2021  |  Pilar Guataquira  | F06  | Funcional  | Positivo  |  Eliminar la pestaña creada en PR015 |  [Video PR016](https://drive.google.com/file/d/1K_jS-Kv1acxAWzsv9Iwr3pEZSqGDY3lY/view?usp=sharing) | No Aplica  |
 |PR017   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR018   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR019   | 31/01/2021  |   |   |   |   |   |   |   |
