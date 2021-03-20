@@ -37,10 +37,7 @@ Ingeniero 2 (Marisela Del Valle): Google Chrome, Version 88.0.4324.96, macOS Big
 | F21 | Inicio de sesión para usuario registrado en la aplicación  |
 | F22 | Edición de correo del usuario loggeado en la aplicación  |
 | F23 | Edición de contraseña del usuario loggeado en la aplicación  |
-| F24 |   |
-| F25 |   |
-| F25 |   |
-| F26 |   |
+
 
 ## ESCENARIOS DE PRUEBAS EJECUTADOS
 
@@ -100,6 +97,5 @@ Ingeniero 2 (Marisela Del Valle): Google Chrome, Version 88.0.4324.96, macOS Big
 |PR052   | 30/01/2021  | Marisela Del Valle  | F22  | Funcional  | Negativo  | El usuario no debe poder ingresar sesión con su correo antiguo | [Video PR052](https://drive.google.com/file/d/10lo-98Z1CApWelT9nBFg9M9fvzBxVu6z/view?usp=sharing)  | Falta  |
 |PR053   | 30/01/2021  | Marisela Del Valle  | F23  | Funcional  | Positivo  |  El usuario debe poder modificar su contraseña de manera exitosa| [Video PR053](https://drive.google.com/file/d/1ZZZjE92d3yNYB8wcytD5jAU-bMskKIg6/view?usp=sharing) | No Aplica  |
 |PR054   | 30/01/2021  | Marisela Del Valle  | F23  | Funcional  | Positivo  |  El usuario debe poder iniciar sesión con su nueva contraseña| [Video PR054](https://drive.google.com/file/d/1uX_gYojPYs_ZsqzQEHdim0NDM2oc0MEE/view?usp=sharing) | No Aplica  |
-|PR053   |  Marisela Del Valle  | F21  | Funcional  | Positivo  |  | [Video PR055]()  | No Aplica  |
-|PR053   |  Marisela Del Valle  | F21  | Funcional  | Positivo  |  | [Video PR055]()  | No Aplica  |
-|PR053   |  Marisela Del Valle  | F21  | Funcional  | Positivo  |  | [Video PR055]()  | No Aplica  |
+|PR055   |  Marisela Del Valle  | F09  | Funcional  | Negativo  | Debe mostrarse mensaje de validación al ingresar correo inválido | [Video PR055](Debe mostrarse mensaje de validación al ingresar correo inválido)  | Falta |
+|PR056   |  Marisela Del Valle  | F21  | Funcional  | Positivo  |  | [Video PR056]()  | No Aplica  |
