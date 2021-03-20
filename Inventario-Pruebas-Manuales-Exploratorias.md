@@ -31,12 +31,12 @@ Ingeniero 2 (Marisela Del Valle): Google Chrome, Version 88.0.4324.96, macOS Big
 | F15 | La aplicación permite editar páginas  |
 | F16 | La aplicación permite hacer ajustes generales  |
 | F17 | La aplicación permite gestionar las integraciones  |
-| F18 |   |
-| F19 |   |
-| F20 |   |
-| F21 |   |
-| F22 |   |
-| F23 |   |
+| F18 | Creación de cuenta para administrador de la aplicación  |
+| F19 | Cierre de sesión del usuario que se encuentra loggeado en la aplicación  |
+| F20 | Recuperación de contraseña para el usuario que desea iniciar sesión en la aplicación  |
+| F21 | Inicio de sesión para usuario registrado en la aplicación  |
+| F22 | Edición de correo del usuario loggeado en la aplicación  |
+| F23 | Edición de contraseña del usuario loggeado en la aplicación  |
 | F24 |   |
 | F25 |   |
 | F25 |   |
@@ -88,11 +88,20 @@ Ingeniero 2 (Marisela Del Valle): Google Chrome, Version 88.0.4324.96, macOS Big
 |PR040   | 31/01/2021  | Pilar Guataquira   |  F16 |  Funcional |   Positivo | Editar título y descripción  | [Video PR040](https://drive.google.com/file/d/13LhnoCzQG3hl8HjsoCiZPxAhf9gCTk9X/view?usp=sharing)  | No Aplica  |
 |PR041   | 31/01/2021  |  Pilar Guataquira   |  F17 |  Funcional |   Positivo | Desactivar integración  | [Video PR041](https://drive.google.com/file/d/1fI-zQB_uX6yIiYZprYzipyUZJw5F6GOE/view?usp=sharing)  | No Aplica  |
 |PR042   | 31/01/2021  |  Pilar Guataquira   |  F17 |  Funcional |   Positivo | Activar Integración  | [Video PR042](https://drive.google.com/file/d/1zHvB3etoB-GXE5v5v0KTzZLw9Nyh6NsK/view?usp=sharing)  | No Aplica  |
-|PR043   |   |   |   |   |   |   |   |   |
-|PR044   |   |   |   |   |   |   |   |   |
-|PR045   |   |   |   |   |   |   |   |   |
-|PR046   |   |   |   |   |   |   |   |   |
-|PR047   |   |   |   |   |   |   |   |   |
-|PR048   |   |   |   |   |   |   |   |   |
-|PR049   |   |   |   |   |   |   |   |   |
-|PR050   |   |   |   |   |   |   |   |   |
+|PR043   |  Marisela Del Valle  | F18  | Funcional  | Positivo  | Creación exitosa de cuenta | [Video PR043](https://drive.google.com/file/d/1b3R_0Z9W_OBY2ah4W8qyRA-w3eYj-apy/view?usp=sharing)  | No Aplica  |
+|PR044   |  Marisela Del Valle  | F18  | Funcional  | Negativo  | Debe mostrar mensaje de validación al intentar crear la cuenta con el nombre del usuario en blanco | [Video PR044](https://drive.google.com/file/d/1GIcTpPVvjxTPFPb7bU1O24iCtUBp0Lpk/view?usp=sharing)  | ExploratoriasF18-Issue1 |
+|PR045   |  Marisela Del Valle  | F19  | Funcional  | Positivo  | Carga de página de inicio de sesión al seleccionar la acción de cierre de sesión | [Video PR045] (https://drive.google.com/file/d/1s8-Lw9m4mENhK3f3UUvWJzzv4Q_sOA1i/view?usp=sharing)  | No Aplica  |
+|PR046   |  Marisela Del Valle  | F19  | Funcional  | Positivo  | Al recargar la página el usuario debe aparecer efectivamente desloggeado | [Video PR046](https://drive.google.com/file/d/1COFiOgb5l8D0H1YFqYvQxAe_EVI40tUb/view?usp=sharing)  | No Aplica  |
+|PR047   |  Marisela Del Valle  | F20  | Funcional  | Positivo  | Al ingresar un correo que no existe debe mostrar un mensaje de validación | [Video PR047](https://drive.google.com/file/d/1XKuEngfkSKsyGwNQbOf6pYKneghoSy8I/view?usp=sharing)  | No Aplica  |
+|PR048   |  Marisela Del Valle  | F20  | Funcional  | Negativo  | Al ingresar un correo registrado debe enviar un correo con las instrucciones para reestablecer la contraseña | [Video PR048](https://drive.google.com/file/d/10TtA04a0atAA8HtyW4Njyntr4a5ftSMI/view?usp=sharing)  | ExploratoriasF20-Issue1  |
+|PR049   |  Marisela Del Valle  | F21  | Funcional  | Positivo  | Inicio de sesión exitoso con las credenciales correctas | [Video PR049](https://drive.google.com/file/d/1RFBcA9fQPwlrvQei2E0Di3jli6UQDg1S/view?usp=sharing)  | No Aplica  |
+|PR050   |  Marisela Del Valle  | F21  | Funcional  | Negativo  | Mostrar mensaje de validación al ingresar contraseña incorrecta | [Video PR050](https://drive.google.com/file/d/1XamCFxXyuBvWu6JgFcnfSOvAftYPbK1T/view?usp=sharing)  | Falta |
+|PR051   |  Marisela Del Valle  | F22  | Funcional  | Positivo  | El usuario debe poder modificar su correo de manera exitosa | [Video PR051](https://drive.google.com/file/d/1F8TQr540VPvZ7jYKI7fB_uTq8yhOZ0uT/view?usp=sharing)  | No Aplica  |
+|PR052   |  Marisela Del Valle  | F22  | Funcional  | Negativo  | El usuario no debe poder ingresar sesión con su correo antiguo | [Video PR052](https://drive.google.com/file/d/10lo-98Z1CApWelT9nBFg9M9fvzBxVu6z/view?usp=sharing)  | Falta  |
+|PR053   |  Marisela Del Valle  | F23  | Funcional  | Positivo  |  El usuario debe poder modificar su contraseña de manera exitosa| [Video PR053]()https://drive.google.com/file/d/1ZZZjE92d3yNYB8wcytD5jAU-bMskKIg6/view?usp=sharing  | No Aplica  |
+|PR054   |  Marisela Del Valle  | F23  | Funcional  | Positivo  |  El usuario debe poder iniciar sesión con su nueva contraseña| [Video PR054]()h
+
+oAplica  |
+|PR053   |  Marisela Del Valle  | F21  | Funcional  | Positivo  |  | [Video PR055]()  | No Aplica  |
+|PR053   |  Marisela Del Valle  | F21  | Funcional  | Positivo  |  | [Video PR055]()  | No Aplica  |
+|PR053   |  Marisela Del Valle  | F21  | Funcional  | Positivo  |  | [Video PR055]()  | No Aplica  |
