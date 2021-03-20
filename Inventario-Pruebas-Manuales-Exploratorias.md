@@ -39,6 +39,8 @@ Ingeniero 2 (Marisela Del Valle): Google Chrome, Version 88.0.4324.96, macOS Big
 | F23 | Edición de contraseña del usuario loggeado en la aplicación  |
 
 
+Nota: Los issues reportados en la siguiente sección, se encuentran en este mismo repositorio, en la sección Issues (https://github.com/maridelvalle15/ghost-automated-tests/issues)
+
 ## ESCENARIOS DE PRUEBAS EJECUTADOS
 
 |  Id. prueba | Fecha (dd/mm/aaaa)  | Autor/Tester  | Funcionalidad  |  Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix)  | Nombre del escenario  | Enlace a video de la prueba  |  Errores encontrados (Id de las incidencias) |
