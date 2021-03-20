@@ -19,18 +19,18 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 | F03 | La aplicación permite eliminar post  |
 | F04 | La aplicación permite crear páginas  |
 | F05 | La aplicación permite eliminar páginas  |
-| F06 | La aplicación permite hacer ajustes en el diseño del Blog (Opciones de navegación) |
-| F07 | La aplicación permite invitar a otras personas para hacer trabajo colaborativo  |
-| F08 | La aplicación permite gestionar a los miembros (staff)  |
-| F09 | La aplicación permite crear etiquetas (TAGS)  |
-| F10 | La aplicación permite editar etiquetas (TAGS)  |
-| F11 | La aplicación permite eliminar etiquetas (TAGS)  |
-| F12 | La aplicación permite visualizar cómo está quedando la página (blog)  |
-| F13 | La aplicación permite editar páginas  |
-| F14 | La aplicación permite hacer ajustes generales  |
-| F15 | La aplicación permite gestionar las integraciones  |
-| F16 |   |
-| F17 |   |
+| F06 | La aplicación permite crear opciones de navegación |
+| F07 | La aplicación permite eliminar opciones de navegación |
+| F08 | La aplicación permite editar opciones de navegación |
+| F09 | La aplicación permite invitar a otras personas para hacer trabajo colaborativo  |
+| F10 | La aplicación permite gestionar a los miembros (staff)  |
+| F11 | La aplicación permite crear etiquetas (TAGS)  |
+| F12 | La aplicación permite editar etiquetas (TAGS)  |
+| F13 | La aplicación permite eliminar etiquetas (TAGS)  |
+| F14 | La aplicación permite visualizar cómo está quedando la página (blog)  |
+| F15 | La aplicación permite editar páginas  |
+| F16 | La aplicación permite hacer ajustes generales  |
+| F17 | La aplicación permite gestionar las integraciones  |
 | F18 |   |
 | F19 |   |
 | F20 |   |
@@ -39,6 +39,8 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 | F23 |   |
 | F24 |   |
 | F25 |   |
+| F25 |   |
+| F26 |   |
 
 ## ESCENARIOS DE PRUEBAS EJECUTADOS
 
@@ -58,12 +60,12 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 |PR012   | 31/01/2021  | Pilar Guataquira  | F04  | Funcional  | Mix  | Crear Nueva Página con mismo título  | [Video PR012](https://drive.google.com/file/d/1HaLUjrx3r_2csqOcFbU1N2AFbQEVIDJF/view?usp=sharing)  | Falta  |
 |PR013   | 31/01/2021  | Pilar Guataquira   | F05  | Funcional  | Positivo  | Eliminar Página Publicada  |  [Video PR013](https://drive.google.com/file/d/1dbuLs4kdmBXgLdzYFplzzCa8kaqhrZMG/view?usp=sharing) | No Aplica  |
 |PR014   | 31/01/2021  | Pilar Guataquira   | F05  | Funcional  | Positivo  | Eliminar Página No Publicada  | [Video PR014](https://drive.google.com/file/d/1eQOUCyspiQgEOtnjOsgAk4tSty5Gmj8S/view?usp=sharing)  | No Aplica  |
-|PR015   | 31/01/2021  | Pilar Guataquira - Marisela Del Valle | F06  |  Funcional | Positivo  |  Creación de nueva pestaña (Opciones de Navegación) en el Blog |  [Video PR015 - Pilar](https://drive.google.com/file/d/1YGuua5RWo9UfBoHTnkl_BS4ZLfgRFzek/view?usp=sharing) [Video PR015 - Marisela](https://drive.google.com/file/d/1qZJxomOMabLS0ozWLpb3PBDX1AhdRnw5/view?usp=sharing) | No Aplica  |
-|PR016   | 31/01/2021  |  Pilar Guataquira  | F06  | Funcional  | Positivo  |  Eliminar la pestaña creada en PR015 |  [Video PR016](https://drive.google.com/file/d/1K_jS-Kv1acxAWzsv9Iwr3pEZSqGDY3lY/view?usp=sharing) | No Aplica  |
-|PR017   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR018   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR019   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR020   | 31/01/2021  |   |   |   |   |   |   |   |
+|PR015   | 31/01/2021  | Pilar Guataquira - Marisela Del Valle | F06  |  Funcional | Positivo  |  Creación de una Opciones de Navegación (de nueva pestaña) en el Blog |  [Video PR015 - Pilar](https://drive.google.com/file/d/1YGuua5RWo9UfBoHTnkl_BS4ZLfgRFzek/view?usp=sharing) [Video PR015 - Marisela](https://drive.google.com/file/d/1qZJxomOMabLS0ozWLpb3PBDX1AhdRnw5/view?usp=sharing) | No Aplica  |
+|PR016   | 31/01/2021  |  Marisela Del Valle  | F06  | Funcional  | Negativo  |  No se debe permitir crear opciones de navegación con campos en blanco |  [Video PR016](https://drive.google.com/file/d/1pf1j8moWQVtq68FJCE9lHPhS_hnDq96u/view) | Preguntar a Marisela  |
+|PR017   | 31/01/2021  | Marisela Del Valle - Pilar Guataquira | F07  | Funcional  | Positivo  | Se debe poder eliminar de manera exitosa las opciones de navegación del sitio  | [Video PR017 - Marisela](https://drive.google.com/file/d/1EYvsCuoT7ym_OD-PbkOLE1fjTm8w9Znk/view?usp=sharing) [Video PR017 - Pilar](https://drive.google.com/file/d/1K_jS-Kv1acxAWzsv9Iwr3pEZSqGDY3lY/view?usp=sharing) | No Aplica  |
+|PR018   | 31/01/2021  | Marisela Del Valle  | F07   | Funcional  | Positivo  | Al eliminar una opción de navegación ésta debe de desaparecer en la previsualización del sitio  | [Video PR018](https://drive.google.com/file/d/1F2JNxuAyO4za7bRld1bbh_bRnE9-6Kix/view?usp=sharing)  | No Aplica  |
+|PR019   | 31/01/2021  | Marisela Del Valle  | F08   | Funcional  | Positivo  | Se debe poder modificar de manera exitosa las opciones de navegación del sitio  | [Video PR019](https://drive.google.com/file/d/1SMurrUvo4aj24U_Rlq10NqsfaGb04AN9/view?usp=sharing)  | No Aplica  |
+|PR020   | 31/01/2021  | Marisela Del Valle  | F08   | Funcional  | Positivo  |  Al editar las opciones de navegación se deben ver los cambios en la previsualización del sitio | [Video PR020](https://drive.google.com/file/d/1EBsAC5UM46Txa3SibCoO9jKUm6DHhiGH/view?usp=sharing)  | No Aplica  |
 |PR021   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR022   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR023   | 31/01/2021  |   |   |   |   |   |   |   |
