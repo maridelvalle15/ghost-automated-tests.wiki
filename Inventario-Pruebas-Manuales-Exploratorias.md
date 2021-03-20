@@ -44,10 +44,10 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 
 |  Id. prueba | Fecha (dd/mm/aaaa)  | Autor/Tester  | Funcionalidad  |  Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix)  | Nombre del escenario  | Enlace a video de la prueba  |  Errores encontrados (Id de las incidencias) |
 |---|---|---|---|---|---|---|---|---|
-|PR001   | 31/01/2021  |  * Pilar Guataquira * Marisela | F01  | Funcional  | Positivo  | Crear Post título corto  | [Video PR001](https://drive.google.com/file/d/12219hTEr2Fl5AZEBNNuAriQ0mdSNO7Pi/view?usp=sharing)  | No Aplica  |
-|PR002   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR003   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR004   | 31/01/2021  |   |   |   |   |   |   |   |
+|PR001   | 31/01/2021  |  * Pilar Guataquira | F01  | Funcional  | Positivo  | Crear Post título corto  | [Video PR001](https://drive.google.com/file/d/12219hTEr2Fl5AZEBNNuAriQ0mdSNO7Pi/view?usp=sharing)  | No Aplica  |
+|PR002   | 31/01/2021  | Pilar Guataquira  | F01  | Funcional  | Negativo  | Crear Post título largo  | [Video PR002](https://drive.google.com/file/d/1cnlOk3684-4nk1Kr2hW8B1FWHERorr4i/view?usp=sharing)  |  Falta reportar |
+|PR003   | 31/01/2021  | Marisela Del Valle  | F01  | Funcional  | Positivo  | Se debe poder crear un post de manera exitosa  | [Video PR003](https://drive.google.com/file/d/1X0xkGsBPtU2oDKGQgj_87GIfcrE5CHn4/view?usp=sharing)  | No Aplica  |
+|PR004   | 31/01/2021  | Marisela Del Valle  | F01  | Funcional  | Positivo  | Al crear un post éste debe ser visible en la previsualización del sitio  |   | No Aplica  |
 |PR005   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR006   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR007   | 31/01/2021  |   |   |   |   |   |   |   |
