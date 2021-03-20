@@ -19,7 +19,7 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 | F03 | La aplicación permite eliminar post  |
 | F04 | La aplicación permite crear páginas  |
 | F05 | La aplicación permite eliminar páginas  |
-| F06 | La aplicación permite hacer ajustes en el diseño del Blog  |
+| F06 | La aplicación permite hacer ajustes en el diseño del Blog (Opciones de navegación) |
 | F07 | La aplicación permite invitar a otras personas para hacer trabajo colaborativo  |
 | F08 | La aplicación permite gestionar a los miembros (staff)  |
 | F09 | La aplicación permite crear etiquetas (TAGS)  |
@@ -58,7 +58,7 @@ Ingeniero 2: Google Chrome, Version 88.0.4324.96, macOS Big Sur Version 11.1 - O
 |PR012   | 31/01/2021  | Pilar Guataquira  | F04  | Funcional  | Mix  | Crear Nueva Página con mismo título  | [Video PR012](https://drive.google.com/file/d/1HaLUjrx3r_2csqOcFbU1N2AFbQEVIDJF/view?usp=sharing)  | Falta  |
 |PR013   | 31/01/2021  | Pilar Guataquira   | F05  | Funcional  | Positivo  | Eliminar Página Publicada  |  [Video PR013](https://drive.google.com/file/d/1dbuLs4kdmBXgLdzYFplzzCa8kaqhrZMG/view?usp=sharing) | No Aplica  |
 |PR014   | 31/01/2021  | Pilar Guataquira   | F05  | Funcional  | Positivo  | Eliminar Página No Publicada  | [Video PR014](https://drive.google.com/file/d/1eQOUCyspiQgEOtnjOsgAk4tSty5Gmj8S/view?usp=sharing)  | No Aplica  |
-|PR015   | 31/01/2021  | Pilar Guataquira  | F06  |  Funcional | Positivo  |  Diseño de nueva pestaña en el Blog |  [Video PR015 - Pilar](https://drive.google.com/file/d/1YGuua5RWo9UfBoHTnkl_BS4ZLfgRFzek/view?usp=sharing) [Video PR015 - Marisela](https://drive.google.com/file/d/1pf1j8moWQVtq68FJCE9lHPhS_hnDq96u/view) | No Aplica  |
+|PR015   | 31/01/2021  | Pilar Guataquira - Marisela Del Valle | F06  |  Funcional | Positivo  |  Creación de nueva pestaña (Opciones de Navegación) en el Blog |  [Video PR015 - Pilar](https://drive.google.com/file/d/1YGuua5RWo9UfBoHTnkl_BS4ZLfgRFzek/view?usp=sharing) [Video PR015 - Marisela](https://drive.google.com/file/d/1qZJxomOMabLS0ozWLpb3PBDX1AhdRnw5/view?usp=sharing) | No Aplica  |
 |PR016   | 31/01/2021  |  Pilar Guataquira  | F06  | Funcional  | Positivo  |  Eliminar la pestaña creada en PR015 |  [Video PR016](https://drive.google.com/file/d/1K_jS-Kv1acxAWzsv9Iwr3pEZSqGDY3lY/view?usp=sharing) | No Aplica  |
 |PR017   | 31/01/2021  |   |   |   |   |   |   |   |
 |PR018   | 31/01/2021  |   |   |   |   |   |   |   |
