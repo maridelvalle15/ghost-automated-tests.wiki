@@ -72,22 +72,22 @@ Ingeniero 2 (Marisela Del Valle): Google Chrome, Version 88.0.4324.96, macOS Big
 |PR024   | 31/01/2021  | Pilar Guataquira  | F10  | Funcional  |  Positivo  | Revocar invitación enviada  | [Video PR024](https://drive.google.com/file/d/1Upv1myjQ7IgQRHUHcijWNgKH8azU8y34/view?usp=sharing)  | No Aplica  |
 |PR025   | 31/01/2021  | Pilar Guataquira  | F10  | Funcional  | Positivo  | Cambiar rol a usuario colaborador  |  [Video PR025 - Pilar](https://drive.google.com/file/d/1kx2JYf2Vk1-RqAXj67gCQOj87IeC2Clt/view?usp=sharing) [Video PR025 - Marisela](https://drive.google.com/file/d/1lJOVMqrnnINeICSQvmE9xe9KaSke_m6d/view?usp=sharing)| No Aplica   |
 |PR026   | 31/01/2021  | Marisela Del Valle  | F10  | Funcional  |  Positivo | Se debe poder editar los datos de los usuarios colaboradores de manera exitosa  | [Video PR026](https://drive.google.com/file/d/1wkiznk3lII8OsXjSqX1soHwPvRdC72rf/view?usp=sharing)  | No Aplica   |
-|PR027   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR028   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR029   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR030   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR031   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR032   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR033   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR034   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR035   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR036   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR037   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR038   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR039   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR040   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR041   | 31/01/2021  |   |   |   |   |   |   |   |
-|PR042   | 31/01/2021  |   |   |   |   |   |   |   |
+|PR027   | 31/01/2021  |  Pilar Guataquira   |  F11 |  Funcional |   Positivo |  Crear Nueva Etiqueta (Tag)  |  [Video PR027](https://drive.google.com/file/d/1xqS6m3NmD3aRV2r-bBNnfud90NT3cZum/view?usp=sharing) | No Aplica  |
+|PR028   | 31/01/2021  | Pilar Guataquira  | F11  |  Funcional | Mixto  | Crear Nueva Etiqueta con mismo título  | [Video PR028](https://drive.google.com/file/d/1Efr5H-a1u4UdnZhn-isGxW5OKVN107X-/view?usp=sharing)  | Falta  |
+|PR029   | 31/01/2021  | Marisela Del Valle  | F11 | Funcional   | Negativo  | Se debe mostrar un mensaje de validación al intentar crear un tag sin nombre  | [Video PR029](https://drive.google.com/file/d/1ESsWWXVVKa0fPnFNS2D59XHDo70a_tJO/view?usp=sharing)  | Falta  |
+|PR030   | 31/01/2021  | Marisela Del Valle  | F11  | Funcional  | Negativo  | Se debe poder crear un tag de manera exitosa después de corregir el error de no ingresar un nombre  | [Video PR030](https://drive.google.com/file/d/1zxuDKJJ4yFDyNt0ZaMC0JlEtuZn_n65l/view?usp=sharing) | Exploratorias-F11-Issue1|
+|PR031   | 31/01/2021  | Pilar Guataquira   |  F12 |  Funcional |   Positivo | Editar Nombre Etiqueta  | [Video PR031](https://drive.google.com/file/d/1aHDjB-XlUZq8FIYJLDa5Z1TAIOlQ_-lx/view?usp=sharing) | No Aplica  |
+|PR032   | 31/01/2021  | Pilar Guataquira   |  F12 |  Funcional |   Negativo | Editar descripción de la etiqueta  |  https://drive.google.com/file/d/1_LxeJaksp9Qbh_IiVRmggIv9YTc0NPU4/view?usp=sharing | Falta |
+|PR033   | 31/01/2021  | Pilar Guataquira   |  F13 |  Funcional |   Positivo |  Eliminar etiqueta no usada | [Video PR033](https://drive.google.com/file/d/1DogvjjjMZtdPA23VRcX4JlT5G_cEc1kQ/view?usp=sharing)  | No Aplica  |
+|PR034   | 31/01/2021  | Pilar Guataquira   |  F13 |  Funcional |   Positivo | Eliminar etiqueta usada  | [Video PR034](https://drive.google.com/file/d/1nH-EuFpzTzbgZtvDiSuIN86uvL9VHcrp/view?usp=sharing)  | No Aplica  |
+|PR035   | 31/01/2021  |  Pilar Guataquira   |  F14 |  Funcional |   Positivo | Visualizar blog dentro de la herramienta | [Video PR035](https://drive.google.com/file/d/1WswAwob02HVQCYy2rX5YYfzGej2ddWDp/view?usp=sharing)  | No Aplica  |
+|PR036   | 31/01/2021  |  Pilar Guataquira   |  F14 |  Funcional |   Positivo |  Visualizar blog fuera de la herramienta | [Video PR036](https://drive.google.com/file/d/1M6IiR8WoeUHEMYTsVUOuxWN7kXuIaX1q/view?usp=sharing)  | No Aplica  |
+|PR037   | 31/01/2021  | Pilar Guataquira   |  F15 |  Funcional |   Positivo | Editar página publicada | [Video PR037](https://drive.google.com/file/d/1m6J2wuOCz1OCpPK_KAP3nxKvManXb_Qk/view?usp=sharing)  | No Aplica  |  
+|PR038   | 31/01/2021  | Pilar Guataquira   |  F15 |  Funcional |   Positivo | Editar página no publicada y con título muy largo  | [Video PR038](https://drive.google.com/file/d/1KlVUbpmuNkzLMiMLY0hQaRZmpIIW9fpH/view?usp=sharing)  | No Aplica  |
+|PR039   | 31/01/2021  | Pilar Guataquira   |  F16 |  Funcional |   Positivo | Editar zona horaria de la página | [Video PR039](https://drive.google.com/file/d/1YRgUed6dK-2vG32_8Ff6FVSiREYB3kY2/view?usp=sharing)  | No Aplica  |
+|PR040   | 31/01/2021  | Pilar Guataquira   |  F16 |  Funcional |   Positivo | Editar título y descripción  | [Video PR040](https://drive.google.com/file/d/13LhnoCzQG3hl8HjsoCiZPxAhf9gCTk9X/view?usp=sharing)  | No Aplica  |
+|PR041   | 31/01/2021  |  Pilar Guataquira   |  F17 |  Funcional |   Positivo | Desactivar integración  | [Video PR041](https://drive.google.com/file/d/1fI-zQB_uX6yIiYZprYzipyUZJw5F6GOE/view?usp=sharing)  | No Aplica  |
+|PR042   | 31/01/2021  |  Pilar Guataquira   |  F17 |  Funcional |   Positivo | Activar Integración  | [Video PR042](https://drive.google.com/file/d/1zHvB3etoB-GXE5v5v0KTzZLw9Nyh6NsK/view?usp=sharing)  | No Aplica  |
 |PR043   |   |   |   |   |   |   |   |   |
 |PR044   |   |   |   |   |   |   |   |   |
 |PR045   |   |   |   |   |   |   |   |   |
