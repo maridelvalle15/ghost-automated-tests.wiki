@@ -2,7 +2,7 @@
 
 **Aplicación bajo pruebas:** Ghost
 
-**Versión:** 3.41.1
+**Versión:** 3.41.6
 
 **Ambiente de pruebas:** 
 
